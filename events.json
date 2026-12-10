@@ -251,6 +251,31 @@
     "notes": "自由参加種目を中心に掲載。体育館の共通体験は10:30から（19日16:00、20日15:30まで）。事前申込枠のある教室は一部満席。"
   },
   {
+    "id": "2026-12-19-ogikubo-science-ennichi",
+    "category": "kodomoto",
+    "title": "荻窪 さいえんす縁日",
+    "startDate": "2026-12-19",
+    "venueName": "荻窪地域区民センター",
+    "address": "東京都杉並区荻窪2丁目34-20",
+    "lat": 35.6985252,
+    "lng": 139.61899,
+    "price": 0,
+    "stayHours": 1.5,
+    "reservation": "not_required",
+    "targetAge": "小学生以上",
+    "tags": [
+      "science",
+      "craft",
+      "hands_on",
+      "indoor"
+    ],
+    "summary": "ホバークラフトに乗ったり、スライムや缶バッジを作ったりできる、無料の科学あそび。",
+    "sourceUrl": "https://ogikubokyougikai.sakura.ne.jp/wp-content/uploads/2026/11/%E3%81%8A%E3%81%8E%E3%81%8F%E3%81%BC383%E5%8F%B7_%E5%8D%98%E3%83%9A%E3%83%BC%E3%82%B8.pdf#page=1",
+    "retrievedDate": "2026-12-10",
+    "officialSource": true,
+    "notes": "12:00〜15:00、事前申込不要・先着順。モーターカーは50台限定。"
+  },
+  {
     "id": "2026-12-25-tamarokuto-robot-park",
     "category": "kodomoto",
     "title": "多摩六都科学館 ロクトロボットパーク2026",
